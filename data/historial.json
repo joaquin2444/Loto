@@ -3,6 +3,66 @@
   "juegos": {
     "primitiva": [
       {
+        "iso": "2026-11-28",
+        "fecha": "Sábado, 28 noviembre 2026",
+        "numeros": [
+          "5",
+          "6",
+          "15",
+          "25",
+          "39",
+          "41"
+        ],
+        "extras": [
+          "C 8",
+          "R 3"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": "9451191",
+        "premios": [
+          {
+            "cat": "Especial (6+R)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "2",
+            "premio": "89.993,00 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "185",
+            "premio": "1.783,64 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "10313",
+            "premio": "46,54 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "195195",
+            "premio": "8,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "1044277",
+            "premio": "1,00 €"
+          }
+        ],
+        "recaudacion": "10.136.281,00 €",
+        "bote": "4.900.000,00 €"
+      },
+      {
         "iso": "2026-11-26",
         "fecha": "Jueves, 26 noviembre 2026",
         "numeros": [
@@ -226,6 +286,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-11-28",
+        "fecha": "Sábado, 28 noviembre 2026",
+        "numeros": [
+          "5",
+          "24",
+          "28",
+          "36",
+          "38",
+          "44"
+        ],
+        "extras": [
+          "C 4",
+          "R 6"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "1",
+            "premio": "1.249.703,69 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "2",
+            "premio": "78.803,13 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "84",
+            "premio": "938,13 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4461",
+            "premio": "26,50 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "85546",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "501500",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.511.589,50 €",
+        "bote": "1.000.000,00 €"
+      },
       {
         "iso": "2026-11-27",
         "fecha": "Viernes, 27 noviembre 2026",
@@ -1064,6 +1179,46 @@
       }
     ],
     "loterianacional": [
+      {
+        "iso": "2026-11-28",
+        "fecha": "Sábado, 28 noviembre 2026",
+        "primero": "20.578",
+        "segundo": "89.894",
+        "cifras4": [
+          "0701",
+          "1545",
+          "4025",
+          "4649"
+        ],
+        "cifras3": [
+          "268",
+          "574",
+          "602",
+          "641",
+          "656",
+          "712",
+          "780",
+          "835",
+          "946",
+          "976"
+        ],
+        "cifras2": [
+          "23",
+          "23",
+          "28",
+          "34",
+          "48",
+          "57",
+          "57",
+          "71",
+          "99"
+        ],
+        "reintegros": [
+          "1",
+          "6",
+          "8"
+        ]
+      },
       {
         "iso": "2026-11-26",
         "fecha": "Jueves, 26 noviembre 2026",
