@@ -407,6 +407,61 @@
     ],
     "bonoloto": [
       {
+        "iso": "2026-12-04",
+        "fecha": "Viernes, 04 diciembre 2026",
+        "numeros": [
+          "8",
+          "16",
+          "24",
+          "25",
+          "30",
+          "35"
+        ],
+        "extras": [
+          "C 27",
+          "R 8"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "1",
+            "premio": "193.116,84 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "104",
+            "premio": "928,45 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "6175",
+            "premio": "23,46 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "111588",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "630350",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "3.137.636,00 €",
+        "bote": "2.400.000,00 €"
+      },
+      {
         "iso": "2026-12-03",
         "fecha": "Jueves, 03 diciembre 2026",
         "numeros": [
@@ -1186,6 +1241,25 @@
       }
     ],
     "euromillones": [
+      {
+        "iso": "2026-12-04",
+        "fecha": "Viernes, 04 diciembre 2026",
+        "numeros": [
+          "2",
+          "10",
+          "16",
+          "36",
+          "50"
+        ],
+        "extras": [
+          "E 9",
+          "E 10"
+        ],
+        "etiquetas": {
+          "E": "Estrellas"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-01",
         "fecha": "Martes, 01 diciembre 2026",
