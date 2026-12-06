@@ -7,24 +7,19 @@
       "iso": "2026-12-07"
     },
     "elgordo": {
-      "importe": "24.000.000 €",
-      "fecha": "Domingo, 06 diciembre 2026",
-      "iso": "2026-12-06"
+      "importe": "25.000.000 €",
+      "fecha": "Domingo, 13 diciembre 2026",
+      "iso": "2026-12-13"
+    },
+    "bonoloto": {
+      "importe": "600.000 €",
+      "fecha": "Lunes, 07 diciembre 2026",
+      "iso": "2026-12-07"
     },
     "euromillones": {
       "importe": "140.000.000 €",
       "fecha": "Martes, 08 diciembre 2026",
       "iso": "2026-12-08"
-    },
-    "quiniela": {
-      "importe": "1.900.000 €",
-      "fecha": "Domingo, 06 diciembre 2026",
-      "iso": "2026-12-06"
-    },
-    "lototurf": {
-      "importe": "1.975.000 €",
-      "fecha": "Domingo, 06 diciembre 2026",
-      "iso": "2026-12-06"
     }
   }
 }
