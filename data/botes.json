@@ -11,15 +11,15 @@
       "fecha": "Domingo, 13 diciembre 2026",
       "iso": "2026-12-13"
     },
-    "bonoloto": {
-      "importe": "1.000.000 €",
-      "fecha": "Martes, 08 diciembre 2026",
-      "iso": "2026-12-08"
-    },
     "euromillones": {
-      "importe": "140.000.000 €",
-      "fecha": "Martes, 08 diciembre 2026",
-      "iso": "2026-12-08"
+      "importe": "157.000.000 €",
+      "fecha": "Viernes, 11 diciembre 2026",
+      "iso": "2026-12-11"
+    },
+    "lototurf": {
+      "importe": "1.990.000 €",
+      "fecha": "Domingo, 13 diciembre 2026",
+      "iso": "2026-12-13"
     }
   }
 }

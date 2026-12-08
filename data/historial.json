@@ -527,6 +527,61 @@
     ],
     "bonoloto": [
       {
+        "iso": "2026-12-08",
+        "fecha": "Martes, 08 diciembre 2026",
+        "numeros": [
+          "8",
+          "9",
+          "24",
+          "29",
+          "41",
+          "49"
+        ],
+        "extras": [
+          "C 1",
+          "R 5"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "1",
+            "premio": "1.023.238,19 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "75",
+            "premio": "2.317,54 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "3487",
+            "premio": "24,92 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "63653",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "372106",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "1.853.326,50 €",
+        "bote": "1.000.000,00 €"
+      },
+      {
         "iso": "2026-12-07",
         "fecha": "Lunes, 07 diciembre 2026",
         "numeros": [
@@ -1526,6 +1581,25 @@
       }
     ],
     "euromillones": [
+      {
+        "iso": "2026-12-08",
+        "fecha": "Martes, 08 diciembre 2026",
+        "numeros": [
+          "11",
+          "22",
+          "24",
+          "26",
+          "36"
+        ],
+        "extras": [
+          "E 5",
+          "E 8"
+        ],
+        "etiquetas": {
+          "E": "Estrellas"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-04",
         "fecha": "Viernes, 04 diciembre 2026",
@@ -2850,6 +2924,27 @@
       }
     ],
     "lototurf": [
+      {
+        "iso": "2026-12-08",
+        "fecha": "Martes, 08 diciembre 2026",
+        "numeros": [
+          "2",
+          "5",
+          "9",
+          "13",
+          "19",
+          "24"
+        ],
+        "extras": [
+          "C 3",
+          "R 3"
+        ],
+        "etiquetas": {
+          "C": "Caballo",
+          "R": "Reintegro"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-06",
         "fecha": "Domingo, 06 diciembre 2026",
