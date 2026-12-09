@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "botes": {
     "primitiva": {
       "importe": "13.800.000 €",
@@ -15,6 +15,11 @@
       "importe": "157.000.000 €",
       "fecha": "Viernes, 11 diciembre 2026",
       "iso": "2026-12-11"
+    },
+    "quiniela": {
+      "importe": "2.600.000 €",
+      "fecha": "Domingo, 13 diciembre 2026",
+      "iso": "2026-12-13"
     },
     "lototurf": {
       "importe": "1.990.000 €",
