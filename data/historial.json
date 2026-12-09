@@ -527,6 +527,61 @@
     ],
     "bonoloto": [
       {
+        "iso": "2026-12-09",
+        "fecha": "Miércoles, 09 diciembre 2026",
+        "numeros": [
+          "2",
+          "3",
+          "17",
+          "28",
+          "40",
+          "46"
+        ],
+        "extras": [
+          "C 33",
+          "R 5"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "1",
+            "premio": "151.684,35 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "100",
+            "premio": "758,42 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4158",
+            "premio": "27,36 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "77883",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "475595",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.377.675,00 €",
+        "bote": "0,00 €"
+      },
+      {
         "iso": "2026-12-08",
         "fecha": "Martes, 08 diciembre 2026",
         "numeros": [
