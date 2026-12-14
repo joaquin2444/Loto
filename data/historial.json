@@ -3,6 +3,66 @@
   "juegos": {
     "primitiva": [
       {
+        "iso": "2026-12-14",
+        "fecha": "Lunes, 14 diciembre 2026",
+        "numeros": [
+          "3",
+          "23",
+          "24",
+          "26",
+          "33",
+          "47"
+        ],
+        "extras": [
+          "C 25",
+          "R 6"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": "9320939",
+        "premios": [
+          {
+            "cat": "Especial (6+R)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "1 (6)",
+            "acertantes": "1",
+            "premio": "690.373,38 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "6",
+            "premio": "18.658,74 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "96",
+            "premio": "2.137,98 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "6960",
+            "premio": "42,89 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "127317",
+            "premio": "8,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "625435",
+            "premio": "1,00 €"
+          }
+        ],
+        "recaudacion": "6.409.800,00 €",
+        "bote": "16.300.000,00 €"
+      },
+      {
         "iso": "2026-12-12",
         "fecha": "Sábado, 12 diciembre 2026",
         "numeros": [
@@ -646,6 +706,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-14",
+        "fecha": "Lunes, 14 diciembre 2026",
+        "numeros": [
+          "11",
+          "18",
+          "25",
+          "31",
+          "40",
+          "49"
+        ],
+        "extras": [
+          "C 20",
+          "R 6"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "3",
+            "premio": "42.743,37 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "60",
+            "premio": "1.068,58 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "3801",
+            "premio": "25,30 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "70245",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "411736",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.049.179,00 €",
+        "bote": "0,00 €"
+      },
       {
         "iso": "2026-12-13",
         "fecha": "Domingo, 13 diciembre 2026",
@@ -2467,6 +2582,57 @@
       }
     ],
     "eurodreams": [
+      {
+        "iso": "2026-12-14",
+        "fecha": "Lunes, 14 diciembre 2026",
+        "numeros": [
+          "6",
+          "12",
+          "16",
+          "20",
+          "30",
+          "37"
+        ],
+        "extras": [
+          "S 1"
+        ],
+        "etiquetas": {
+          "S": "Sueño"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6 + 1)",
+            "acertantes": "1",
+            "premio": "7.200.000,00 €"
+          },
+          {
+            "cat": "2 (6 + 0)",
+            "acertantes": "1",
+            "premio": "120.000,00 €"
+          },
+          {
+            "cat": "3 (5 + 0)",
+            "acertantes": "89",
+            "premio": "658,77 €"
+          },
+          {
+            "cat": "4 (4 + 0)",
+            "acertantes": "4498",
+            "premio": "36,54 €"
+          },
+          {
+            "cat": "5 (3 + 0)",
+            "acertantes": "64497",
+            "premio": "5,35 €"
+          },
+          {
+            "cat": "6 (2 + 0)",
+            "acertantes": "377029",
+            "premio": "2,50 €"
+          }
+        ]
+      },
       {
         "iso": "2026-12-10",
         "fecha": "Jueves, 10 diciembre 2026",
