@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "juegos": {
     "primitiva": [
       {
@@ -706,6 +706,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-16",
+        "fecha": "Miércoles, 16 diciembre 2026",
+        "numeros": [
+          "1",
+          "2",
+          "4",
+          "21",
+          "30",
+          "34"
+        ],
+        "extras": [
+          "C 47",
+          "R 9"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "2",
+            "premio": "72.468,29 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "65",
+            "premio": "1.114,90 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4159",
+            "premio": "26,14 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "81309",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "467248",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.333.153,00 €",
+        "bote": "0,00 €"
+      },
       {
         "iso": "2026-12-15",
         "fecha": "Martes, 15 diciembre 2026",
