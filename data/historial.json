@@ -3,6 +3,66 @@
   "juegos": {
     "primitiva": [
       {
+        "iso": "2026-12-17",
+        "fecha": "Jueves, 17 diciembre 2026",
+        "numeros": [
+          "15",
+          "19",
+          "24",
+          "25",
+          "41",
+          "46"
+        ],
+        "extras": [
+          "C 13",
+          "R 2"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": "8692538",
+        "premios": [
+          {
+            "cat": "Especial (6+R)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "4",
+            "premio": "50.744,14 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "135",
+            "premio": "2.756,47 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "8980",
+            "premio": "60,28 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "183279",
+            "premio": "8,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "1055157",
+            "premio": "1,00 €"
+          }
+        ],
+        "recaudacion": "10.775.944,00 €",
+        "bote": "17.500.000,00 €"
+      },
+      {
         "iso": "2026-12-14",
         "fecha": "Lunes, 14 diciembre 2026",
         "numeros": [
@@ -706,6 +766,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-17",
+        "fecha": "Jueves, 17 diciembre 2026",
+        "numeros": [
+          "10",
+          "15",
+          "20",
+          "27",
+          "39",
+          "47"
+        ],
+        "extras": [
+          "C 14",
+          "R 0"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "86",
+            "premio": "2.541,64 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4193",
+            "premio": "26,06 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "80576",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "467040",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.335.350,00 €",
+        "bote": "600.000,00 €"
+      },
       {
         "iso": "2026-12-16",
         "fecha": "Miércoles, 16 diciembre 2026",
@@ -2712,6 +2827,57 @@
     ],
     "eurodreams": [
       {
+        "iso": "2026-12-17",
+        "fecha": "Jueves, 17 diciembre 2026",
+        "numeros": [
+          "8",
+          "13",
+          "21",
+          "29",
+          "33",
+          "34"
+        ],
+        "extras": [
+          "S 5"
+        ],
+        "etiquetas": {
+          "S": "Sueño"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6 + 1)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (6 + 0)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5 + 0)",
+            "acertantes": "120",
+            "premio": "488,61 €"
+          },
+          {
+            "cat": "4 (4 + 0)",
+            "acertantes": "4972",
+            "premio": "33,06 €"
+          },
+          {
+            "cat": "5 (3 + 0)",
+            "acertantes": "70040",
+            "premio": "4,93 €"
+          },
+          {
+            "cat": "6 (2 + 0)",
+            "acertantes": "409644",
+            "premio": "2,50 €"
+          }
+        ]
+      },
+      {
         "iso": "2026-12-14",
         "fecha": "Lunes, 14 diciembre 2026",
         "numeros": [
@@ -3140,6 +3306,43 @@
       }
     ],
     "loterianacional": [
+      {
+        "iso": "2026-12-17",
+        "fecha": "Jueves, 17 diciembre 2026",
+        "primero": "12.714",
+        "segundo": "05.444",
+        "cifras4": [
+          "2422",
+          "2802",
+          "9309",
+          "9404"
+        ],
+        "cifras3": [
+          "015",
+          "062",
+          "164",
+          "412",
+          "425",
+          "487",
+          "673"
+        ],
+        "cifras2": [
+          "02",
+          "08",
+          "15",
+          "27",
+          "38",
+          "50",
+          "59",
+          "69",
+          "71"
+        ],
+        "reintegros": [
+          "0",
+          "4",
+          "9"
+        ]
+      },
       {
         "iso": "2026-12-12",
         "fecha": "Sábado, 12 diciembre 2026",
