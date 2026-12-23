@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "juegos": {
     "primitiva": [
       {
@@ -886,6 +886,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-22",
+        "fecha": "Martes, 22 diciembre 2026",
+        "numeros": [
+          "2",
+          "19",
+          "31",
+          "32",
+          "37",
+          "49"
+        ],
+        "extras": [
+          "C 20",
+          "R 8"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "2",
+            "premio": "77.330,78 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "67",
+            "premio": "1.154,19 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "3993",
+            "premio": "29,05 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "76732",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "480767",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.400.524,00 €",
+        "bote": "600.000,00 €"
+      },
       {
         "iso": "2026-12-21",
         "fecha": "Lunes, 21 diciembre 2026",
@@ -2656,6 +2711,25 @@
       }
     ],
     "euromillones": [
+      {
+        "iso": "2026-12-22",
+        "fecha": "Martes, 22 diciembre 2026",
+        "numeros": [
+          "3",
+          "14",
+          "18",
+          "19",
+          "36"
+        ],
+        "extras": [
+          "E 4",
+          "E 6"
+        ],
+        "etiquetas": {
+          "E": "Estrellas"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-18",
         "fecha": "Viernes, 18 diciembre 2026",
