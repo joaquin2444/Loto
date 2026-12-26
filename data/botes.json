@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "botes": {
     "primitiva": {
       "importe": "24.000.000 €",
@@ -11,15 +11,10 @@
       "fecha": "Domingo, 27 diciembre 2026",
       "iso": "2026-12-27"
     },
-    "bonoloto": {
-      "importe": "1.900.000 €",
-      "fecha": "Viernes, 25 diciembre 2026",
-      "iso": "2026-12-25"
-    },
     "euromillones": {
-      "importe": "54.000.000 €",
-      "fecha": "Viernes, 25 diciembre 2026",
-      "iso": "2026-12-25"
+      "importe": "17.000.000 €",
+      "fecha": "Martes, 29 diciembre 2026",
+      "iso": "2026-12-29"
     },
     "lototurf": {
       "importe": "2.010.000 €",

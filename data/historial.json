@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "juegos": {
     "primitiva": [
       {
@@ -946,6 +946,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-25",
+        "fecha": "Viernes, 25 diciembre 2026",
+        "numeros": [
+          "13",
+          "17",
+          "23",
+          "27",
+          "38",
+          "41"
+        ],
+        "extras": [
+          "C 20",
+          "R 7"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "1",
+            "premio": "1.994.326,63 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "1",
+            "premio": "109.574,91 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "83",
+            "premio": "660,09 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "3891",
+            "premio": "21,12 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "67396",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "365476",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "1.816.574,50 €",
+        "bote": "1.900.000,00 €"
+      },
       {
         "iso": "2026-12-24",
         "fecha": "Jueves, 24 diciembre 2026",
@@ -2881,6 +2936,25 @@
       }
     ],
     "euromillones": [
+      {
+        "iso": "2026-12-25",
+        "fecha": "Viernes, 25 diciembre 2026",
+        "numeros": [
+          "7",
+          "16",
+          "27",
+          "39",
+          "41"
+        ],
+        "extras": [
+          "E 1",
+          "E 3"
+        ],
+        "etiquetas": {
+          "E": "Estrellas"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-22",
         "fecha": "Martes, 22 diciembre 2026",
