@@ -1,7 +1,67 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "juegos": {
     "primitiva": [
+      {
+        "iso": "2026-12-26",
+        "fecha": "Sábado, 26 diciembre 2026",
+        "numeros": [
+          "14",
+          "33",
+          "38",
+          "41",
+          "45",
+          "46"
+        ],
+        "extras": [
+          "C 32",
+          "R 3"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": "2265715",
+        "premios": [
+          {
+            "cat": "Especial (6+R)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "4",
+            "premio": "47.245,48 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "149",
+            "premio": "2.325,28 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "7923",
+            "premio": "63,61 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "153415",
+            "premio": "8,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "1005036",
+            "premio": "1,00 €"
+          }
+        ],
+        "recaudacion": "9.726.708,00 €",
+        "bote": "24.000.000,00 €"
+      },
       {
         "iso": "2026-12-24",
         "fecha": "Jueves, 24 diciembre 2026",
@@ -946,6 +1006,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-26",
+        "fecha": "Sábado, 26 diciembre 2026",
+        "numeros": [
+          "8",
+          "14",
+          "26",
+          "29",
+          "39",
+          "43"
+        ],
+        "extras": [
+          "C 5",
+          "R 9"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "1",
+            "premio": "393.985,58 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "1",
+            "premio": "143.267,49 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "72",
+            "premio": "994,91 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "3860",
+            "premio": "27,84 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "72391",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "445931",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.235.336,50 €",
+        "bote": "0,00 €"
+      },
       {
         "iso": "2026-12-25",
         "fecha": "Viernes, 25 diciembre 2026",
