@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "juegos": {
     "primitiva": [
       {
@@ -1006,6 +1006,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-27",
+        "fecha": "Domingo, 27 diciembre 2026",
+        "numeros": [
+          "8",
+          "11",
+          "13",
+          "22",
+          "34",
+          "37"
+        ],
+        "extras": [
+          "C 12",
+          "R 8"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "88",
+            "premio": "1.912,19 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4533",
+            "premio": "18,56 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "76118",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "384282",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "1.923.066,00 €",
+        "bote": "0,00 €"
+      },
       {
         "iso": "2026-12-26",
         "fecha": "Sábado, 26 diciembre 2026",
@@ -3282,6 +3337,73 @@
     ],
     "elgordo": [
       {
+        "iso": "2026-12-27",
+        "fecha": "Domingo, 27 diciembre 2026",
+        "numeros": [
+          "6",
+          "30",
+          "34",
+          "36",
+          "51"
+        ],
+        "extras": [
+          "C 1"
+        ],
+        "etiquetas": {
+          "C": "Clave"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (5+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (4+C)",
+            "acertantes": "25",
+            "premio": "9.533,95 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "218",
+            "premio": "196,24 €"
+          },
+          {
+            "cat": "5 (3+C)",
+            "acertantes": "922",
+            "premio": "53,03 €"
+          },
+          {
+            "cat": "6 (3)",
+            "acertantes": "9055",
+            "premio": "17,55 €"
+          },
+          {
+            "cat": "7 (2+C)",
+            "acertantes": "14707",
+            "premio": "8,31 €"
+          },
+          {
+            "cat": "8 (2)",
+            "acertantes": "150540",
+            "premio": "3,00 €"
+          },
+          {
+            "cat": "Clave",
+            "acertantes": "265659",
+            "premio": "1,50 €"
+          }
+        ],
+        "recaudacion": "4.620.741,00 €",
+        "bote": "26.700.000,00 €"
+      },
+      {
         "iso": "2026-12-20",
         "fecha": "Domingo, 20 diciembre 2026",
         "numeros": [
@@ -4652,6 +4774,69 @@
     ],
     "quiniela": [
       {
+        "iso": "2026-12-27",
+        "fecha": "Domingo, 27 diciembre 2026",
+        "numeros": [
+          "1",
+          "2",
+          "2",
+          "X",
+          "1",
+          "X",
+          "2",
+          "2",
+          "1",
+          "X",
+          "1",
+          "2",
+          "2",
+          "2"
+        ],
+        "extras": [],
+        "etiquetas": {},
+        "joker": null,
+        "pleno": "1-1",
+        "premios": [
+          {
+            "cat": "P15",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "14",
+            "acertantes": "2",
+            "premio": "79.575,48 €"
+          },
+          {
+            "cat": "13",
+            "acertantes": "15",
+            "premio": "4.973,47 €"
+          },
+          {
+            "cat": "12",
+            "acertantes": "214",
+            "premio": "348,61 €"
+          },
+          {
+            "cat": "11",
+            "acertantes": "2244",
+            "premio": "33,25 €"
+          },
+          {
+            "cat": "10",
+            "acertantes": "17171",
+            "premio": "5,21 €"
+          },
+          {
+            "cat": "Elige 8",
+            "acertantes": "15",
+            "premio": "1.524,51 €"
+          }
+        ],
+        "recaudacion": "994.694,00 €",
+        "bote": "0,00 €"
+      },
+      {
         "iso": "2026-12-20",
         "fecha": "Domingo, 20 diciembre 2026",
         "numeros": [
@@ -5218,6 +5403,71 @@
       }
     ],
     "lototurf": [
+      {
+        "iso": "2026-12-27",
+        "fecha": "Domingo, 27 diciembre 2026",
+        "numeros": [
+          "9",
+          "19",
+          "24",
+          "25",
+          "26",
+          "29"
+        ],
+        "extras": [
+          "C 5",
+          "R 7"
+        ],
+        "etiquetas": {
+          "C": "Caballo",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5+C)",
+            "acertantes": "6",
+            "premio": "570,32 €"
+          },
+          {
+            "cat": "4 (5)",
+            "acertantes": "22",
+            "premio": "207,39 €"
+          },
+          {
+            "cat": "5 (4+C)",
+            "acertantes": "150",
+            "premio": "15,21 €"
+          },
+          {
+            "cat": "6 (4)",
+            "acertantes": "563",
+            "premio": "8,10 €"
+          },
+          {
+            "cat": "7 (3+C)",
+            "acertantes": "1349",
+            "premio": "3,38 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "10569",
+            "premio": "1,00 €"
+          }
+        ],
+        "recaudacion": "114.063,00 €",
+        "bote": "2.010.000,00 €"
+      },
       {
         "iso": "2026-12-20",
         "fecha": "Domingo, 20 diciembre 2026",

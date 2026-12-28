@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "botes": {
     "primitiva": {
       "importe": "25.500.000 €",
@@ -7,9 +7,14 @@
       "iso": "2026-12-28"
     },
     "elgordo": {
-      "importe": "26.700.000 €",
-      "fecha": "Domingo, 27 diciembre 2026",
-      "iso": "2026-12-27"
+      "importe": "27.500.000 €",
+      "fecha": "Domingo, 03 enero 2027",
+      "iso": "2027-01-03"
+    },
+    "bonoloto": {
+      "importe": "600.000 €",
+      "fecha": "Lunes, 28 diciembre 2026",
+      "iso": "2026-12-28"
     },
     "euromillones": {
       "importe": "17.000.000 €",
@@ -20,11 +25,6 @@
       "importe": "1.100.000 €",
       "fecha": "Domingo, 03 enero 2027",
       "iso": "2027-01-03"
-    },
-    "lototurf": {
-      "importe": "2.010.000 €",
-      "fecha": "Domingo, 27 diciembre 2026",
-      "iso": "2026-12-27"
     }
   }
 }
