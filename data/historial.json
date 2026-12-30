@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "juegos": {
     "primitiva": [
       {
@@ -1066,6 +1066,61 @@
       }
     ],
     "bonoloto": [
+      {
+        "iso": "2026-12-29",
+        "fecha": "Martes, 29 diciembre 2026",
+        "numeros": [
+          "5",
+          "20",
+          "23",
+          "28",
+          "39",
+          "40"
+        ],
+        "extras": [
+          "C 43",
+          "R 7"
+        ],
+        "etiquetas": {
+          "C": "Complementario",
+          "R": "Reintegro"
+        },
+        "joker": null,
+        "premios": [
+          {
+            "cat": "1 (6)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "2 (5+C)",
+            "acertantes": "0",
+            "premio": "0,00 €"
+          },
+          {
+            "cat": "3 (5)",
+            "acertantes": "73",
+            "premio": "3.444,91 €"
+          },
+          {
+            "cat": "4 (4)",
+            "acertantes": "4471",
+            "premio": "28,12 €"
+          },
+          {
+            "cat": "5 (3)",
+            "acertantes": "86420",
+            "premio": "4,00 €"
+          },
+          {
+            "cat": "Reintegro",
+            "acertantes": "525856",
+            "premio": "0,50 €"
+          }
+        ],
+        "recaudacion": "2.630.979,00 €",
+        "bote": "1.000.000,00 €"
+      },
       {
         "iso": "2026-12-28",
         "fecha": "Lunes, 28 diciembre 2026",
@@ -3221,6 +3276,25 @@
       }
     ],
     "euromillones": [
+      {
+        "iso": "2026-12-29",
+        "fecha": "Martes, 29 diciembre 2026",
+        "numeros": [
+          "13",
+          "26",
+          "35",
+          "36",
+          "37"
+        ],
+        "extras": [
+          "E 6",
+          "E 10"
+        ],
+        "etiquetas": {
+          "E": "Estrellas"
+        },
+        "joker": null
+      },
       {
         "iso": "2026-12-25",
         "fecha": "Viernes, 25 diciembre 2026",
