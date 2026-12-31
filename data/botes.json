@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "botes": {
     "primitiva": {
       "importe": "27.500.000 €",
@@ -11,11 +11,6 @@
       "fecha": "Domingo, 03 enero 2027",
       "iso": "2027-01-03"
     },
-    "bonoloto": {
-      "importe": "1.500.000 €",
-      "fecha": "Miércoles, 30 diciembre 2026",
-      "iso": "2026-12-30"
-    },
     "euromillones": {
       "importe": "25.000.000 €",
       "fecha": "Viernes, 01 enero 2027",
@@ -23,6 +18,11 @@
     },
     "quiniela": {
       "importe": "1.100.000 €",
+      "fecha": "Domingo, 03 enero 2027",
+      "iso": "2027-01-03"
+    },
+    "lototurf": {
+      "importe": "2.030.000 €",
       "fecha": "Domingo, 03 enero 2027",
       "iso": "2027-01-03"
     }
