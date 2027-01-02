@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "botes": {
     "primitiva": {
       "importe": "30.000.000 €",
@@ -11,10 +11,15 @@
       "fecha": "Domingo, 03 enero 2027",
       "iso": "2027-01-03"
     },
+    "bonoloto": {
+      "importe": "400.000 €",
+      "fecha": "Sábado, 02 enero 2027",
+      "iso": "2027-01-02"
+    },
     "euromillones": {
-      "importe": "25.000.000 €",
-      "fecha": "Viernes, 01 enero 2027",
-      "iso": "2027-01-01"
+      "importe": "37.000.000 €",
+      "fecha": "Martes, 05 enero 2027",
+      "iso": "2027-01-05"
     },
     "quiniela": {
       "importe": "1.100.000 €",
